@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "orderpender",
+        "uuid": 9553450,
+        "checksum": "uup4x"
+    },
+    "settings": {
+        "retries": 1,
+        "enabled": true,
+        "mode": "debug"
+    }
+}
